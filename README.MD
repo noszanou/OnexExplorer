@@ -4,7 +4,7 @@ OnexExplorer is an open-source tool for unpacking and repacking .NOS data files 
 
 **If you paid for this software, you got scammed. It is free.**
 
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/x6JY7QGDyx)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/XCjhtYV7DD)
 
 ## What it does ##
 
